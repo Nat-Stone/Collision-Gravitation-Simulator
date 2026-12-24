@@ -1,7 +1,7 @@
 # Collision/Gravitation Simulator
 https://sites.google.com/view/nat-stone-programming-projects/collisiongravitation-simulator
 
-This simulator is capable of modelling rigid collisions, gravitation, springs, strings, and Coulomb's law, with related constants such as little g, big G, restitution, friction, and drag being adjustable and quantities such as momentum and energy being visible in an in-simulation menu. Dynamic balls, springs, strings, and immovable rectangular, triangular, circular, and custom walls are supported. 
+This simulator is capable of modelling rigid collisions, gravitation, springs, strings, Coulomb's law, and magnetic fields, with related constants such as little g, big G, restitution, friction, and drag being adjustable and quantities such as momentum and energy being visible in an in-simulation menu. Dynamic balls, springs, strings, and static rectangular, triangular, circular, and custom walls are supported. 
 
 Test your knowledge with the challenges; can you find the unknown attribute of the red object with only the provided green objects? Try to use as little information as possible. Note that randomness is enabled for challenges, so repeated trials, sometimes with varying values of given objects, are recommended.
 
@@ -206,15 +206,22 @@ Click "defaults" to edit object creation defaults.
     "μₛ" controls the coefficient of static friction between a wall and balls.
     "μₖ" controls the coefficient of kinetic friction between a wall and balls.
 Click "variables" to edit simulation variables.
-  Click "general" to edit general settings.
+  Click "simulation" to edit simulation settings.
     "speed" is the speed of the simulation.
     "height" is the in-simulation height of the screen (the width will automatically adjust).
     "randomness" is the amount, on average, a ball will accelerate randomly.
-  Click "forces" to edit force-related constants.
+  Click "constants" to edit force-related constants.
+    "grav" toggles gravitation between balls.
+    "elec" toggles the electric force between balls.
     "G" is the universal gravitational constant.
-    "gx" is the horizontal component of the uniform gravitation force.
-    "gy" is the vertical component of the uniform gravitation force.
     "Coulomb" is Coulomb's constant.
+    "ε₀" is the vacuum permittivity.
+  Click "uniform fields" to edit uniform field strengths.
+    "gx" is the horizontal component of the uniform gravitation field.
+    "gy" is the vertical component of the uniform gravitation field.
+    "Ex" is the horizontal component of the uniform electric field.
+    "Ey" is the vertical component of the uniform electric field.
+    "B" is the uniform magnetic field, with positive field pointing out of the screen.
   Click "ball" to edit ball-related constants.
     "collide" is whether or not balls collide with other balls.
     "rest" is the coefficient of restitution between balls.
@@ -227,4 +234,4 @@ Click "info" to view the simulation information.
   "mom y" is the total vertical momentum of balls in the simulation.
   "kinetic" is the total translational and rotational kinetic energy of balls in the simulation.
   "potential" is the total potential energy (elastic potential, potential due to uniform gravity (relative to the closest point on the dist inc lattice to the bottom left of the screen), potential due to gravity between balls, potential due to charge interactions between balls) in the simulation.
-  "energy" is the total energy of the simulation (translational kinetic, rotational kinetic, elastic potential, potential due to uniform gravity (relative to the closest point on the dist inc lattice to the bottom left of the screen), potential due to gravity between balls, potential due to charge interactions between balls).
+  "energy" is the total energy of the simulation (translational kinetic, rotational kinetic, elastic potential, potential due to uniform gravity and electric forces (relative to the closest point on the dist inc lattice to the bottom left of the screen), potential due to gravity and the electric force between balls).
